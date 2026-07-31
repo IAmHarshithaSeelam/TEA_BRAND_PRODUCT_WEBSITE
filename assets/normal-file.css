@@ -1,0 +1,91 @@
+ 
+.container:has(.card-1:hover) .bg-img-2,
+.container:has(.card-1:hover) .bg-img-3,
+.container:has(.card-1:hover) .bg-img-4,
+.container:has(.card-1:hover) .bg-img-5,
+.container:has(.card-1:hover) .content2,
+.container:has(.card-1:hover) .content3,
+.container:has(.card-1:hover) .content4,
+.container:has(.card-1:hover) .content5 {
+  opacity: 0;
+}
+
+.container:has(.card-1:hover) .bg-img-1,
+.container:has(.card-1:hover) .content1 {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ================= CARD 2 ================= */
+
+.container:has(.card-2:hover) .bg-img-1,
+.container:has(.card-2:hover) .bg-img-3,
+.container:has(.card-2:hover) .bg-img-4,
+.container:has(.card-2:hover) .bg-img-5,
+.container:has(.card-2:hover) .content1,
+.container:has(.card-2:hover) .content3,
+.container:has(.card-2:hover) .content4,
+.container:has(.card-2:hover) .content5 {
+  opacity: 0;
+}
+
+.container:has(.card-2:hover) .bg-img-2,
+.container:has(.card-2:hover) .content2 {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ================= CARD 3 ================= */
+
+.container:has(.card-3:hover) .bg-img-1,
+.container:has(.card-3:hover) .bg-img-2,
+.container:has(.card-3:hover) .bg-img-4,
+.container:has(.card-3:hover) .bg-img-5,
+.container:has(.card-3:hover) .content1,
+.container:has(.card-3:hover) .content2,
+.container:has(.card-3:hover) .content4,
+.container:has(.card-3:hover) .content5 {
+  opacity: 0;
+}
+
+.container:has(.card-3:hover) .bg-img-3,
+.container:has(.card-3:hover) .content3 {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ================= CARD 4 ================= */
+
+.container:has(.card-4:hover) .bg-img-1,
+.container:has(.card-4:hover) .bg-img-2,
+.container:has(.card-4:hover) .bg-img-3,
+.container:has(.card-4:hover) .bg-img-5,
+.container:has(.card-4:hover) .content1,
+.container:has(.card-4:hover) .content2,
+.container:has(.card-4:hover) .content3,
+.container:has(.card-4:hover) .content5 {
+  opacity: 0;
+}
+
+.container:has(.card-4:hover) .bg-img-4,
+.container:has(.card-4:hover) .content4 {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.container:has(.card-5:hover) .bg-img-1,
+.container:has(.card-5:hover) .bg-img-2,
+.container:has(.card-5:hover) .bg-img-3,
+.container:has(.card-5:hover) .bg-img-4,
+.container:has(.card-5:hover) .content1,
+.container:has(.card-5:hover) .content2,
+.container:has(.card-5:hover) .content3,
+.container:has(.card-5:hover) .content4 {
+  opacity: 0;
+}
+
+.container:has(.card-5:hover) .bg-img-5,
+.container:has(.card-5:hover) .content5 {
+  opacity: 1;
+  transform: translateY(0);
+} 
